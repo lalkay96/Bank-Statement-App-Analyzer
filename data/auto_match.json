@@ -1,0 +1,14 @@
+{
+  "expenses": {
+    "Food": ["Temitope Oluwatosin Odunlade", "Ofada"],
+    "Shopping": ["Ace Mall", "Honey Royal"],
+    "Airtime": ["airtime", "recharge"],
+    "Internet": ["spectranet", "MTN Nigeria"]
+  },
+  "income": {
+    "9jacashflow": ["9jacashflow"],
+    "Youtube": ["youtube ads"],
+    "Crypto P2P": ["crypto p2p"],
+    "Filta.ng Salary": ["filta.ng"]
+  }
+}
